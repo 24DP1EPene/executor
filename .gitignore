@@ -1,0 +1,12 @@
+# Virtual environment directory
+.venv/
+# VSCode settings
+.vscode/
+# Python cache files
+__pycache__/
+# Distribution archives
+dist/
+# Build directories
+build/
+# Package metadata
+executor.egg-info/

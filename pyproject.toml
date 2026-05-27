@@ -1,0 +1,14 @@
+[project]
+name = "executor"
+author = "GoonChamber"
+version = "0.1.0"
+description = ""
+readme = "README.md"
+license = "MIT"
+dependencies = []
+
+[build-system]
+requires = ["setuptools"]
+build-backend = "setuptools.build_meta"
+[tool.setuptools.packages.find]
+where = ["src"]  # This tells setuptools to look for packages inside 'src'
